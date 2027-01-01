@@ -6,11 +6,11 @@
 
 **把随身 Wi-Fi 的电量、充电状态、网络速率和流量，放到安卓桌面。**
 
-[下载 v1.6.38 APK](https://github.com/MichaelJiangg/Android-UULink/releases/download/v1.6.38/UULinker.apk) · [v1.6.38 · U60 Pro B31 接入与插件命令更新](https://github.com/MichaelJiangg/Android-UULink/releases/tag/v1.6.38)
+[下载 v1.6.39 APK](https://github.com/MichaelJiangg/Android-UULink/releases/download/v1.6.39/UULinker.apk) · [v1.6.39 · Android Pro 会员、U60 Pro 全套控制与组件商城](https://github.com/MichaelJiangg/Android-UULink/releases/tag/v1.6.39)
 
 适用于 Android 8.0 及以上。支持三种接入：**原厂系统（自动识别 goform／ZWRT 只读）、UFI 高级后台、OpenWrt 设备端插件（U60 Pro 使用 B31 专用插件）**。本仓库只提供产品说明与安装包，不提供应用源码。
 
-本版新增 U60 Pro B31 OpenWrt 专用插件接入、U60 Pro 原厂 ZWRT 传输自动识别，并更新 App 内置的 OpenWrt 插件安装／更新命令：U30 Air／F50／F50 Pro 指向 `uulinker.cn` 的 `0.3.1-202612171225`，U60 Pro 指向 `0.3.1-202612210358-u60pro-b31`；U60 Pro 连接页同时提供「在 App 内检查并更新插件」。此前版本已提供原厂系统、UFI 高级后台、OpenWrt 三种接入、四款桌面组件、产品用户群入口与应用更名 UULinker。
+本版正式上线 Android Pro 会员（7 天免费试用、¥18 一次买断、授权码与赠送兑换码激活）、组件商城（19 款桌面主题，U60 Pro 支持电池温度显示），并补齐 U60 Pro OpenWrt 短信管理、OP 后台免密自动登录、三频 Wi-Fi 管理与全量频段锁定；内置 OpenWrt 与 U60 Pro 插件安装命令更新至 `v0.3.5-202612291640`。此前版本已提供原厂系统、UFI 高级后台、OpenWrt 三种接入、四款桌面组件、产品用户群入口与应用更名 UULinker。
 
 ## WHY · 为什么会有这个产品？
 
